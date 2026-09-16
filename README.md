@@ -1,2 +1,2 @@
-# YMJ.CODE
-it's ymj &amp; power2
+# PJ scholar AI
+An AI for more than 1 Purpose 
